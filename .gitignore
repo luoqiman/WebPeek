@@ -1,0 +1,22 @@
+# Swift Package Manager build products and caches
+.build/
+.swiftpm/
+
+# Generated macOS application bundle
+dist/
+*.app/
+
+# Generated icon bundle; rebuild from the PNG source with build-app.sh
+Resources/WebPeek.icns
+
+# Xcode and local IDE state
+DerivedData/
+xcuserdata/
+.idea/
+.vscode/
+
+# macOS and editor metadata
+.DS_Store
+*.swp
+*.swo
+*~

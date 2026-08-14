@@ -1,3 +1,0 @@
-module WebPeekPackageTests {
-    header "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/include/WebPeekPackageTests-Swift.h"
-}
