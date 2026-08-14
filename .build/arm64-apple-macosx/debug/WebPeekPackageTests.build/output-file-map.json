@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeekPackageTests.build/primary.swiftdeps"
+  },
+  "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeekPackageTests.derived/runner.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeekPackageTests.build/runner.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeekPackageTests.build/runner.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeekPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeekPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeekPackageTests.build/runner.dia"
+  }
+}

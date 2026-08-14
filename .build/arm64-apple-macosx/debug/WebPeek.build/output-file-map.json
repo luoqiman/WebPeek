@@ -1,0 +1,75 @@
+{
+  "": {
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/primary.swiftdeps"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/BrowserViewModel.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserViewModel.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserViewModel.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserViewModel~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserViewModel.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserViewModel.dia"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/DesktopUserAgent.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/DesktopUserAgent.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/DesktopUserAgent.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/DesktopUserAgent~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/DesktopUserAgent.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/DesktopUserAgent.dia"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/URLNormalizer.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/URLNormalizer.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/URLNormalizer.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/URLNormalizer~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/URLNormalizer.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/URLNormalizer.dia"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/BrowserWebView.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserWebView.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserWebView.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserWebView~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserWebView.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/BrowserWebView.dia"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/ContentView.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/ContentView.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/ContentView.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/ContentView.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/ContentView.dia"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/EdgeExitButtonView.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/EdgeExitButtonView.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/EdgeExitButtonView.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/EdgeExitButtonView~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/EdgeExitButtonView.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/EdgeExitButtonView.dia"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/WindowAccessor.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowAccessor.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowAccessor.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowAccessor~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowAccessor.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowAccessor.dia"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/WebPeekApp.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WebPeekApp.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WebPeekApp.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WebPeekApp~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WebPeekApp.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WebPeekApp.dia"
+  },
+  "/private/var/www/workflow/mac/video/Sources/WebPeek/WindowDragController.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowDragController.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowDragController.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowDragController~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowDragController.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/WindowDragController.dia"
+  },
+  "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/DerivedSources/resource_bundle_accessor.swift": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/resource_bundle_accessor.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/debug/WebPeek.build/resource_bundle_accessor.dia"
+  }
+}

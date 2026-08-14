@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/WebPeekTests.d",
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/WebPeekTests.o",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/primary.swiftdeps"
+  },
+  "/private/var/www/workflow/mac/video/Tests/WebPeekTests/URLNormalizerTests.swift": {
+    "object": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/URLNormalizerTests.swift.o",
+    "swiftmodule": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/URLNormalizerTests~partial.swiftmodule",
+    "swift-dependencies": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/URLNormalizerTests.swiftdeps",
+    "diagnostics": "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/URLNormalizerTests.dia"
+  }
+}

@@ -1,0 +1,830 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.xctest/Contents/MacOS/WebPeekPackageTests",
+      "packagePath" : "/private/var/www/workflow/mac/video",
+      "productName" : "WebPeekPackageTests"
+    }
+  ],
+  "copyCommands" : {
+    "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek_WebPeek.bundle/Resources" : {
+      "inputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/private/var/www/workflow/mac/video/Resources"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "directory",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek_WebPeek.bundle/Resources"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.WebPeek-arm64-apple-macosx-release.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/sources",
+      "importPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/BrowserViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/DesktopUserAgent.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/URLNormalizer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/BrowserWebView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/EdgeExitButtonView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/WindowAccessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/WebPeekApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/WindowDragController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<WebPeek-arm64-apple-macosx-release.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "WebPeek",
+      "moduleOutputPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules/WebPeek.swiftmodule",
+      "objects" : [
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/BrowserViewModel.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/DesktopUserAgent.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/URLNormalizer.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/BrowserWebView.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/ContentView.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/EdgeExitButtonView.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WindowAccessor.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WebPeekApp.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WindowDragController.swift.o",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "10",
+        "-serialize-diagnostics",
+        "-O",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "WebPeek_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "video"
+      ],
+      "outputFileMapPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/BrowserViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/DesktopUserAgent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/URLNormalizer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/BrowserWebView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/EdgeExitButtonView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WindowAccessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WebPeekApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WindowDragController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules/WebPeek.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/BrowserViewModel.swift",
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/DesktopUserAgent.swift",
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/URLNormalizer.swift",
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/BrowserWebView.swift",
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/ContentView.swift",
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/EdgeExitButtonView.swift",
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/WindowAccessor.swift",
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/WebPeekApp.swift",
+        "/private/var/www/workflow/mac/video/Sources/WebPeek/WindowDragController.swift",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build",
+      "wholeModuleOptimization" : true
+    },
+    "C.WebPeekPackageTests-arm64-apple-macosx-release.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/sources",
+      "importPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules/WebPeekTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "WebPeekPackageTests",
+      "moduleOutputPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules/WebPeekPackageTests.swiftmodule",
+      "objects" : [
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "10",
+        "-serialize-diagnostics",
+        "-O",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/include/WebPeekPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "video"
+      ],
+      "outputFileMapPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules/WebPeekPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build",
+      "wholeModuleOptimization" : true
+    },
+    "C.WebPeekTests-arm64-apple-macosx-release.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/sources",
+      "importPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Tests/WebPeekTests/URLNormalizerTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "WebPeekTests",
+      "moduleOutputPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules/WebPeekTests.swiftmodule",
+      "objects" : [
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/URLNormalizerTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "10",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/index/store",
+        "-O",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "video"
+      ],
+      "outputFileMapPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/URLNormalizerTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules/WebPeekTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/private/var/www/workflow/mac/video/Tests/WebPeekTests/URLNormalizerTests.swift"
+      ],
+      "tempsPath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "WebPeek" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "WebPeek",
+      "-package-name",
+      "video",
+      "-c",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/BrowserViewModel.swift",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/DesktopUserAgent.swift",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/URLNormalizer.swift",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/BrowserWebView.swift",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/ContentView.swift",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/EdgeExitButtonView.swift",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/WindowAccessor.swift",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/WebPeekApp.swift",
+      "/private/var/www/workflow/mac/video/Sources/WebPeek/WindowDragController.swift",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "10",
+      "-serialize-diagnostics",
+      "-O",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "WebPeek_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "video",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "WebPeekPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "WebPeekPackageTests",
+      "-package-name",
+      "video",
+      "-c",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.derived/runner.swift",
+      "-I",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "10",
+      "-serialize-diagnostics",
+      "-O",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/include/WebPeekPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "video",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "WebPeekTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "WebPeekTests",
+      "-package-name",
+      "video",
+      "-c",
+      "/private/var/www/workflow/mac/video/Tests/WebPeekTests/URLNormalizerTests.swift",
+      "-I",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "10",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/index/store",
+      "-O",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "video",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "WebPeek" : [
+
+    ],
+    "WebPeekPackageTests" : [
+      "WebPeekTests",
+      "WebPeek"
+    ],
+    "WebPeekTests" : [
+      "WebPeek"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/BrowserViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/DesktopUserAgent.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/URLNormalizer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/BrowserWebView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/EdgeExitButtonView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/Views/WindowAccessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/WebPeekApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Sources/WebPeek/WindowDragController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/sources"
+    },
+    "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/BrowserViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/BrowserWebView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/DesktopUserAgent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/EdgeExitButtonView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/URLNormalizer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WebPeekApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WindowAccessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WindowDragController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/resource_bundle_accessor.swift.o"
+        }
+      ],
+      "outputFilePath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.product/Objects.LinkFileList"
+    },
+    "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/sources"
+    },
+    "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/BrowserViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/BrowserWebView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/DesktopUserAgent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/EdgeExitButtonView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/URLNormalizer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WebPeekApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WindowAccessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/WindowDragController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeek.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/URLNormalizerTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekPackageTests.product/Objects.LinkFileList"
+    },
+    "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/private/var/www/workflow/mac/video/Tests/WebPeekTests/URLNormalizerTests.swift"
+        }
+      ],
+      "outputFilePath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/WebPeekTests.build/sources"
+    },
+    "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/private/var/www/workflow/mac/video/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
